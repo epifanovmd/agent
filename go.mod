@@ -11,7 +11,7 @@ require gopkg.in/yaml.v3 v3.0.1
 require github.com/shirou/gopsutil/v4 v4.25.10
 
 require (
-	go.etcd.io/bbolt v1.5.0
+	go.etcd.io/bbolt v1.5.1
 	golang.org/x/sys v0.49.0
 )
 
